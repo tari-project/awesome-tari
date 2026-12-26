@@ -5,6 +5,7 @@ A collection of awesome things regarding the Tari and Minotari networks
 * [Address decoder](https://krakaw.github.io/wallet-decoder/)
 * [Tari Tracker](https://taritracker.com)
 * [Tari LMDB Inspector](https://github.com/OIEIEIO/tari-lmdb-inspector)
+* [Tari Address Preflight](https://xio-tari-tools.github.io/tari-address-preflight/) - Local-only checker for Minotari L1 and Ootle L2 addresses: checksum, network and payment-reference validation, visual fingerprints, batch payout-list audit, and QR payment cards. Source: https://github.com/xio-tari-tools/tari-address-preflight
 
 # Learning
 
